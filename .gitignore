@@ -1,0 +1,58 @@
+HELP.md
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# JRebel 配置文件
+rebel.xml
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+### custom ###
+date.txt
+.vagrant/
+thq-data/
+!docker/compose/openvpn/conf/server.key
+!ansible/roles/router/service/files/openvpn/server.key
+*.key
+sops_age_keys.txt
+ansible_vault_password*
+
+### syncthing ###
+.stfolder
+.stignore
+
+### terraform ###
+# https://developer.hashicorp.com/terraform/language/style#gitignore
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform.tfstate.lock.info
